@@ -1,0 +1,776 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE
+(§ 2 & NRS 639.2351)
+A.B. 104
+ASSEMBLY BILL NO. 104–ASSEMBLYMEMBER BROWN-MAY
+PREFILED DECEMBER 8, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to certified registered
+nurse anesthetists. (BDR 54-21)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to health care; revising provisions relating to
+certified registered nurse anesthetists; requiring the State
+Board of Nursing to authorize an advanced practice
+registered nurse to practice in a role as a certified
+registered nurse anesthetist under certain circumstances;
+requiring a person who wishes to practice as a certified
+registered nurse anesthetist to be licensed as an advanced
+practice registered nurse; removing provisions governing
+fees for the separate registration of certified registered
+nurse anesthetists; revising provisions authorizing a
+certified registered nurse anesthetist to order, prescribe,
+possess and administer controlled substances, poisons,
+dangerous drugs and devices under certain circumstances;
+repealing provisions relating to the issuance of a
+certificate of registration as a certified registered nurse
+anesthetist; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Board of Nursing to issue a certificate of
+2 registration to practice as a certified registered nurse anesthetist, for the purpose of
+3 administering anesthetic agents to a person under the care of a licensed physician, a
+4 licensed dentist or a licensed podiatric physician, to a registered nurse who has
+5 successfully completed a nationally accredited program in the science of anesthesia
+6 and who meets any additional requirements prescribed by regulation of the Board.
+7 (NRS 632.014, 632.2395) Existing law additionally authorizes a certified registered
+8 nurse anesthetist working under the supervision of a physician licensed to practice
+-
+*AB104*
+
+– 2 –
+9 medicine or osteopathic medicine to order, prescribe, possess and administer
+10 controlled substances, poisons, dangerous drugs and devices to treat a patient under
+11 the care of the licensed physician in a critical access hospital or a hospital located in
+12 a city whose population is less than 25,000 before, during and after surgery or
+13 childbirth. (NRS 632.2397)
+14 Existing law authorizes the Board to issue a license as an advanced practice
+15 registered nurse to certain registered nurses and requires the Board to adopt
+16 regulations: (1) specifying any additional training, education and experience
+17 necessary for licensure as an advanced practice registered nurse; and (2) delineating
+18 the authorized scope of practice of an advanced practice registered nurse. (NRS
+19 632.237) An advanced practice registered nurse may prescribe controlled
+20 substances, poisons, dangerous drugs and devices, subject to certain limitations, if
+21 authorized to do so by the Board and registered with the State Board of Pharmacy.
+22 (NRS 632.237, 639.2351)
+23 Section 2 of this bill requires the Board to authorize an advanced practice
+24 registered nurse to practice in a role as a certified registered nurse anesthetist, for
+25 the purpose of administering anesthetic agents to a person under the care of a
+26 licensed physician, a licensed dentist or a licensed podiatric physician, if the
+27 advanced practice registered nurse has successfully completed a nationally
+28 accredited program in the science of anesthesia and meets any additional
+29 requirements prescribed by the Board. Sections 3 and 15 of this bill remove and
+30 repeal provisions governing the issuance of and fees for a certificate of registration
+31 as a certified registered nurse anesthetist and the scope of practice under that
+32 certificate, thus requiring a person who wishes to practice as a certified registered
+33 nurse anesthetist to be licensed as an advanced practice registered nurse and
+34 authorized to do so by the Board.
+35 Sections 1 and 4-13 of this bill make conforming changes to remove references
+36 to a person who holds a certificate of registration as a certified registered nurse
+37 anesthetist from provisions of existing law which are applicable to both advanced
+38 practice registered nurses and certified registered nurse anesthetists, including
+39 provisions which authorize an advanced practice registered nurse or certified
+40 registered nurse anesthetist to order, prescribe, possess or administer controlled
+41 substances, poisons, dangerous drugs and devices in certain circumstances. An
+42 advanced practice registered nurse who is authorized by the Board to practice in a
+43 role as a certified registered nurse anesthetist would be subject to discipline and
+44 criminal and civil penalties to the same extent as other practitioners who unlawfully
+45 possess, prescribe or administer a controlled substance, dangerous drug or poison.
+46 (NRS 453.236, 453.305, 453.326, 453.3363, 453.553 454.170, 454.356)
+47 Section 14 of this bill authorizes a person who holds a valid certificate of
+48 registration to practice as a certified registered nurse anesthetist on September 30,
+49 2027, to continue to practice under that certificate until October 1, 2028, without
+50 obtaining a license as an advanced practice registered nurse, subject to applicable
+51 law and regulations in effect on September 30, 2027. Section 14 also provides that
+52 until October 1, 2028, certificates of registration required for such practice may be
+53 renewed and a person may carry out an order or fill a prescription lawfully issued
+54 under that section, in accordance with the applicable law and regulations in effect
+55 on September 30, 2027.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 630.021 is hereby amended to read as follows:
+2 630.021 “Practice of respiratory care” includes:
+-
+*AB104*
+
+– 3 –
+1 1. Therapeutic and diagnostic use of medical gases, humidity
+2 and aerosols and the maintenance of associated apparatus;
+3 2. The administration of drugs and medications to the
+4 cardiopulmonary system;
+5 3. The provision of ventilatory assistance and control;
+6 4. Postural drainage and percussion, breathing exercises and
+7 other respiratory rehabilitation procedures;
+8 5. Cardiopulmonary resuscitation and maintenance of natural
+9 airways and the insertion and maintenance of artificial airways;
+10 6. Carrying out the written orders of a physician, physician
+11 assistant, anesthesiologist assistant [, certified registered nurse
+12 anesthetist] or an advanced practice registered nurse relating to
+13 respiratory care;
+14 7. Techniques for testing to assist in diagnosis, monitoring,
+15 treatment and research related to respiratory care, including the
+16 measurement of ventilatory volumes, pressures and flows, collection
+17 of blood and other specimens, testing of pulmonary functions,
+18 performance of laboratory testing authorized by NRS 652.210 and
+19 hemodynamic and other related physiological monitoring of the
+20 cardiopulmonary system; and
+21 8. Training relating to the practice of respiratory care.
+22 Sec. 2. NRS 632.237 is hereby amended to read as follows:
+23 632.237 1. The Board may issue a license to practice as an
+24 advanced practice registered nurse to a registered nurse:
+25 (a) Who is licensed by endorsement pursuant to NRS 632.161 or
+26 632.162 and holds a corresponding valid and unrestricted license to
+27 practice as an advanced practice registered nurse in the District of
+28 Columbia or any other state or territory of the United States; or
+29 (b) Who:
+30 (1) Has completed an educational program designed to
+31 prepare a registered nurse to:
+32 (I) Perform designated acts of medical diagnosis;
+33 (II) Prescribe therapeutic or corrective measures; and
+34 (III) Prescribe controlled substances, poisons, dangerous
+35 drugs and devices;
+36 (2) Except as otherwise provided in subsection [7,] 8,
+37 submits proof that he or she is certified as an advanced practice
+38 registered nurse by the American Board of Nursing Specialties, the
+39 National Commission for Certifying Agencies of the Institute for
+40 Credentialing Excellence, or their successor organizations, or any
+41 other nationally recognized certification agency approved by the
+42 Board; and
+-
+*AB104*
+
+– 4 –
+1 (3) Meets any other requirements established by the Board
+2 for such licensure.
+3 2. An advanced practice registered nurse may:
+4 (a) Engage in selected medical diagnosis and treatment;
+5 (b) Order home health care for a patient;
+6 (c) If authorized pursuant to NRS 639.2351 and subject to the
+7 limitations set forth in subsection 3, prescribe controlled substances,
+8 poisons, dangerous drugs and devices; and
+9 (d) Provide his or her signature, certification, stamp, verification
+10 or endorsement when a signature, certification, stamp, verification
+11 or endorsement by a physician is required, if providing such a
+12 signature, certification, stamp, verification or endorsement is within
+13 the authorized scope of practice of an advanced practice registered
+14 nurse.
+15  An advanced practice registered nurse shall not engage in any
+16 diagnosis, treatment or other conduct which the advanced practice
+17 registered nurse is not qualified to perform.
+18 3. An advanced practice registered nurse who is authorized to
+19 prescribe controlled substances, poisons, dangerous drugs and
+20 devices pursuant to NRS 639.2351 shall not prescribe a controlled
+21 substance listed in schedule II unless:
+22 (a) The advanced practice registered nurse has at least 2 years or
+23 2,000 hours of clinical experience; or
+24 (b) The controlled substance is prescribed pursuant to a protocol
+25 approved by a collaborating physician.
+26 4. An advanced practice registered nurse may perform the acts
+27 described in paragraphs (a), (b) and (c) of subsection 2 by using
+28 equipment that transfers information concerning the medical
+29 condition of a patient in this State electronically, telephonically or
+30 by fiber optics, including, without limitation, through telehealth, as
+31 defined in NRS 629.515, from within or outside this State or the
+32 United States.
+33 5. Nothing in paragraph (d) of subsection 2 shall be deemed to
+34 expand the scope of practice of an advanced practice registered
+35 nurse who provides his or her signature, certification, stamp,
+36 verification or endorsement in the place of a physician.
+37 6. The Board shall authorize an advanced practice registered
+38 nurse to practice in a role as a certified registered nurse
+39 anesthetist, for the purpose of administering anesthetic agents to a
+40 person under the care of a licensed physician, a licensed dentist or
+41 a licensed podiatric physician, if the advanced practice registered
+42 nurse:
+-
+*AB104*
+
+– 5 –
+1 (a) Has successfully completed a nationally accredited
+2 program in the science of anesthesia; and
+3 (b) Meets any additional requirements prescribed by the
+4 Board.
+5 7. The Board shall adopt regulations:
+6 (a) Specifying any additional training, education and experience
+7 necessary for licensure as an advanced practice registered nurse.
+8 (b) Delineating the authorized scope of practice of an advanced
+9 practice registered nurse, including, without limitation, when an
+10 advanced practice registered nurse is qualified to provide his or her
+11 signature, certification, stamp, verification or endorsement in the
+12 place of a physician.
+13 (c) Establishing the procedure for application for licensure as an
+14 advanced practice registered nurse.
+15 [7.] 8. The provisions of subparagraph (2) of paragraph (b) of
+16 subsection 1 do not apply to an advanced practice registered nurse
+17 who obtains a license before July 1, 2014.
+18 Sec. 3. NRS 632.345 is hereby amended to read as follows:
+19 632.345 1. The Board shall establish and may amend a
+20 schedule of fees and charges for the following items and within the
+21 following ranges:
+22
+23 Not less Not more
+24 than than
+25 Application for license to
+26 practice professional nursing
+27 (registered nurse), including
+28 a license by endorsement........................ $45 $100
+29 Application for license to
+30 practice practical nursing,
+31 including a license by
+32 endorsement ............................................. 30 90
+33 Application for temporary
+34 license to practice
+35 professional nursing or
+36 practical nursing pursuant to
+37 NRS 632.300, which fee
+38 must be credited toward the
+39 fee required for a regular
+40 license, if the applicant
+41 applies for a license .................................. 15 50
+42 Application for a certificate to
+43 practice as a nursing
+44 assistant or medication aide -
+45 certified .................................................... 15 50
+-
+*AB104*
+
+– 6 –
+1 Not less Not more
+2 than than
+3 Application for a temporary
+4 certificate to practice as a
+5 nursing assistant pursuant to
+6 NRS 632.300, which fee
+7 must be credited toward the
+8 fee required for a regular
+9 certificate, if the applicant
+10 applies for a certificate ............................. $5 $40
+11 Biennial fee for renewal of a
+12 license ....................................................... 40 100
+13 Biennial fee for renewal of a
+14 certificate .................................................. 20 50
+15 Fee for reinstatement of a
+16 license ....................................................... 10 100
+17 Application for a license to
+18 practice as an advanced
+19 practice registered nurse,
+20 including a license by
+21 endorsement ............................................. 50 200
+22 [Application for a certificate of
+23 registration to practice as a
+24 certified registered nurse
+25 anesthetist ................................................. 50 200]
+26 Biennial fee for renewal of a
+27 license to practice as an
+28 advanced practice registered
+29 nurse [or a certificate of
+30 registration to practice as a
+31 certified registered nurse
+32 anesthetist]................................................ 50 200
+33 Examination fee for license to
+34 practice professional nursing .................... 20 100
+35 Examination fee for license to
+36 practice practical nursing ......................... 10 90
+37 Rewriting examination for
+38 license to practice
+39 professional nursing ................................. 20 100
+40 Rewriting examination for
+41 license to practice practical
+42 nursing ...................................................... 10 90
+43 Duplicate license ............................................. 5 30
+44 Duplicate certificate ........................................ 5 30
+-
+*AB104*
+
+– 7 –
+1 Not less Not more
+2 than than
+3 Proctoring examination for
+4 candidate from another state .................. $25 $150
+5 Fee for approving one course of
+6 continuing education ................................ 10 50
+7 Fee for reviewing one course of
+8 continuing education which
+9 has been changed since
+10 approval ...................................................... 5 30
+11 Annual fee for approval of all
+12 courses of continuing
+13 education offered .................................... 100 500
+14 Annual fee for review of
+15 training program ....................................... 60 100
+16 Certification examination .............................. 10 90
+17 Approval of instructors of
+18 training programs ..................................... 50 100
+19 Approval of proctors for
+20 certification examinations ........................ 20 50
+21 Approval of training programs .................... 150 250
+22 Validation of licensure or
+23 certification ................................................ 5 25
+24
+25 2. If an applicant submits an application for a license by
+26 endorsement pursuant to NRS 632.162 or 632.282, the Board shall
+27 collect not more than one-half of the fee set forth in subsection 1 for
+28 the initial issuance of the license.
+29 3. The Board may collect the fees and charges established
+30 pursuant to this section, and those fees or charges must not be
+31 refunded.
+32 Sec. 4. NRS 639.0125 is hereby amended to read as follows:
+33 639.0125 “Practitioner” means:
+34 1. A physician, dentist, veterinarian or podiatric physician who
+35 holds a license to practice his or her profession in this State;
+36 2. A hospital, pharmacy or other institution licensed, registered
+37 or otherwise permitted to distribute, dispense, conduct research with
+38 respect to or administer drugs in the course of professional practice
+39 or research in this State;
+40 3. An advanced practice registered nurse who has been
+41 authorized to prescribe controlled substances, poisons, dangerous
+42 drugs and devices;
+43 4. A physician assistant who:
+44 (a) Holds a license issued by the Board of Medical Examiners;
+45 and
+-
+*AB104*
+
+– 8 –
+1 (b) Is authorized by the Board to possess, administer, prescribe
+2 or dispense controlled substances, poisons, dangerous drugs or
+3 devices under the supervision of a physician as required by chapter
+4 630 of NRS;
+5 5. A physician assistant who:
+6 (a) Holds a license issued by the State Board of Osteopathic
+7 Medicine; and
+8 (b) Is authorized by the Board to possess, administer, prescribe
+9 or dispense controlled substances, poisons, dangerous drugs or
+10 devices under the supervision of an osteopathic physician as
+11 required by chapter 633 of NRS;
+12 6. An optometrist who is certified by the Nevada State Board
+13 of Optometry to prescribe and administer pharmaceutical agents
+14 pursuant to NRS 636.288, when the optometrist prescribes or
+15 administers pharmaceutical agents within the scope of his or her
+16 certification;
+17 7. A dental hygienist who:
+18 (a) Holds a valid license to practice dental hygiene in this State;
+19 (b) Is authorized to prescribe and dispense the dangerous drugs
+20 and devices listed in NRS 631.3105 in accordance with the
+21 provisions of that section and the regulations adopted pursuant
+22 thereto; and
+23 (c) Holds a certificate issued pursuant to NRS 639.1374 by the
+24 State Board of Pharmacy authorizing him or her to so prescribe; or
+25 8. A pharmacist who is registered pursuant to NRS 639.28079
+26 to prescribe and dispense drugs for medication-assisted treatment . [;
+27 or
+28 9. A certified registered nurse anesthetist who orders,
+29 prescribes, possesses or administers controlled substances, poisons,
+30 dangerous drugs or devices in accordance with NRS 632.2397.]
+31 Sec. 5. NRS 453.038 is hereby amended to read as follows:
+32 453.038 “Chart order” means an order entered on the chart of a
+33 patient:
+34 1. In a hospital, facility for intermediate care or facility for
+35 skilled nursing which is licensed as such by the Health Care
+36 Purchasing and Compliance Division of the Nevada Health
+37 Authority; or
+38 2. Under emergency treatment in a hospital by a physician,
+39 advanced practice registered nurse, [certified registered nurse
+40 anesthetist,] dentist or podiatric physician, or on the written or oral
+41 order of a physician, physician assistant or anesthesiologist assistant
+42 licensed pursuant to chapter 630 or 633 of NRS, advanced practice
+43 registered nurse, [certified registered nurse anesthetist,] dentist or
+44 podiatric physician authorizing the administration of a drug to the
+45 patient.
+-
+*AB104*
+
+– 9 –
+1 Sec. 6. NRS 453.091 is hereby amended to read as follows:
+2 453.091 1. “Manufacture” means the production, preparation,
+3 propagation, compounding, conversion or processing of a substance,
+4 either directly or indirectly by extraction from substances of natural
+5 origin, or independently by means of chemical synthesis, or by a
+6 combination of extraction and chemical synthesis, and includes any
+7 packaging or repackaging of the substance or labeling or relabeling
+8 of its container.
+9 2. “Manufacture” does not include the preparation,
+10 compounding, packaging or labeling of a substance by a pharmacist,
+11 physician, physician assistant licensed pursuant to chapter 630 or
+12 633 of NRS, dentist, podiatric physician, advanced practice
+13 registered nurse [, certified registered nurse anesthetist] or
+14 veterinarian:
+15 (a) As an incident to the administering or dispensing of a
+16 substance in the course of his or her professional practice; or
+17 (b) By an authorized agent under his or her supervision, for the
+18 purpose of, or as an incident to, research, teaching or chemical
+19 analysis and not for sale.
+20 Sec. 7. NRS 453.126 is hereby amended to read as follows:
+21 453.126 “Practitioner” means:
+22 1. A physician, dentist, veterinarian or podiatric physician who
+23 holds a license to practice his or her profession in this State and is
+24 registered pursuant to this chapter.
+25 2. An advanced practice registered nurse who holds a
+26 certificate from the State Board of Pharmacy authorizing him or her
+27 to dispense or to prescribe and dispense controlled substances.
+28 3. A scientific investigator or a pharmacy, hospital or other
+29 institution licensed, registered or otherwise authorized in this State
+30 to distribute, dispense, conduct research with respect to, to
+31 administer, or use in teaching or chemical analysis, a controlled
+32 substance in the course of professional practice or research.
+33 4. A euthanasia technician who is licensed by the Nevada State
+34 Board of Veterinary Medical Examiners and registered pursuant to
+35 this chapter, while he or she possesses or administers sodium
+36 pentobarbital pursuant to his or her license and registration.
+37 5. A physician assistant who:
+38 (a) Holds a license from the Board of Medical Examiners; and
+39 (b) Is authorized by the Board to possess, administer, prescribe
+40 or dispense controlled substances under the supervision of a
+41 physician as required by chapter 630 of NRS.
+42 6. A physician assistant who:
+43 (a) Holds a license from the State Board of Osteopathic
+44 Medicine; and
+-
+*AB104*
+
+– 10 –
+1 (b) Is authorized by the Board to possess, administer, prescribe
+2 or dispense controlled substances under the supervision of an
+3 osteopathic physician as required by chapter 633 of NRS.
+4 7. An optometrist who is certified by the Nevada State Board
+5 of Optometry to prescribe and administer pharmaceutical agents
+6 pursuant to NRS 636.288, when the optometrist prescribes or
+7 administers pharmaceutical agents within the scope of his or her
+8 certification.
+9 8. [A certified registered nurse anesthetist who orders,
+10 prescribes, possesses or administers controlled substances in
+11 accordance with NRS 632.2397.
+12 9.] A pharmacist who is registered pursuant to NRS 639.28079
+13 to prescribe and dispense drugs for medication-assisted treatment.
+14 Sec. 8. NRS 453.128 is hereby amended to read as follows:
+15 453.128 1. “Prescription” means:
+16 (a) An order given individually for the person for whom
+17 prescribed, directly from a physician, physician assistant licensed
+18 pursuant to chapter 630 or 633 of NRS, dentist, podiatric physician,
+19 optometrist, advanced practice registered nurse, [certified registered
+20 nurse anesthetist,] pharmacist registered pursuant to NRS 639.28079
+21 or veterinarian, or his or her agent, to a pharmacist or indirectly by
+22 means of an order signed by the practitioner or an electronic
+23 transmission from the practitioner to a pharmacist; or
+24 (b) A chart order written for an inpatient specifying drugs which
+25 he or she is to take home upon his or her discharge.
+26 2. The term does not include a chart order written for an
+27 inpatient for use while he or she is an inpatient.
+28 Sec. 9. NRS 453.226 is hereby amended to read as follows:
+29 453.226 1. Every practitioner or other person who dispenses
+30 any controlled substance within this State or who proposes to
+31 engage in the dispensing of any controlled substance within this
+32 State shall obtain biennially a registration issued by the Board in
+33 accordance with its regulations. A person must present proof that he
+34 or she is authorized to access the database of the program
+35 established pursuant to NRS 453.162 before the Board may issue or
+36 renew a registration.
+37 2. A person registered by the Board in accordance with the
+38 provisions of NRS 453.011 to 453.552, inclusive, to dispense or
+39 conduct research with controlled substances may possess, dispense
+40 or conduct research with those substances to the extent authorized
+41 by the registration and in conformity with the other provisions of
+42 those sections.
+43 3. The following persons are not required to register and may
+44 lawfully possess and distribute controlled substances pursuant to the
+45 provisions of NRS 453.011 to 453.552, inclusive:
+-
+*AB104*
+
+– 11 –
+1 (a) An agent or employee of a registered dispenser of a
+2 controlled substance if he or she is acting in the usual course of his
+3 or her business or employment;
+4 (b) A common or contract carrier or warehouseman, or an
+5 employee thereof, whose possession of any controlled substance is
+6 in the usual course of business or employment;
+7 (c) An ultimate user or a person in possession of any controlled
+8 substance pursuant to a lawful order of a physician, physician
+9 assistant licensed pursuant to chapter 630 or 633 of NRS, dentist,
+10 advanced practice registered nurse, [certified registered nurse
+11 anesthetist,] podiatric physician, pharmacist registered pursuant to
+12 NRS 639.28079 or veterinarian or in lawful possession of a schedule
+13 V substance; or
+14 (d) A physician who:
+15 (1) Holds a locum tenens license issued by the Board of
+16 Medical Examiners or a temporary license issued by the State Board
+17 of Osteopathic Medicine; and
+18 (2) Is registered with the Drug Enforcement Administration
+19 at a location outside this State.
+20 4. The Board may waive the requirement for registration of
+21 certain dispensers if it finds it consistent with the public health and
+22 safety.
+23 5. A separate registration is required at each principal place of
+24 business or professional practice where the applicant dispenses
+25 controlled substances.
+26 6. The Board may inspect the establishment of a registrant or
+27 applicant for registration in accordance with the Board’s regulations.
+28 Sec. 10. NRS 453.336 is hereby amended to read as follows:
+29 453.336 1. Except as otherwise provided in subsection 6, a
+30 person shall not knowingly or intentionally possess a controlled
+31 substance, unless the substance was obtained directly from, or
+32 pursuant to, a prescription or order of a physician, physician
+33 assistant licensed pursuant to chapter 630 or 633 of NRS, dentist,
+34 podiatric physician, optometrist, advanced practice registered nurse,
+35 [certified registered nurse anesthetist,] pharmacist registered
+36 pursuant to NRS 639.28079 or veterinarian while acting in the
+37 course of his or her professional practice, or except as otherwise
+38 authorized by the provisions of NRS 453.005 to 453.552, inclusive.
+39 2. Except as otherwise provided in subsections 3, 4 and 5 and
+40 in NRS 453.3363, and unless a greater penalty is provided in NRS
+41 212.160, 453.3385, 453.3387 or 453.339, a person who violates this
+42 section:
+43 (a) For a first or second offense, if the controlled substance is
+44 listed in schedule I or II and the quantity possessed is less than 14
+45 grams, or if the controlled substance is listed in schedule III, IV or V
+-
+*AB104*
+
+– 12 –
+1 and the quantity possessed is less than 28 grams, is guilty of
+2 possession of a controlled substance and shall be punished for a
+3 category E felony as provided in NRS 193.130. In accordance with
+4 NRS 176.211, the court shall defer judgment upon the consent of the
+5 person.
+6 (b) For a third or subsequent offense, if the controlled substance
+7 is listed in schedule I or II and the quantity possessed is less than 14
+8 grams, or if the controlled substance is listed in schedule III, IV or V
+9 and the quantity possessed is less than 28 grams, or if the offender
+10 has previously been convicted two or more times in the aggregate of
+11 any violation of the law of the United States or of any state, territory
+12 or district relating to a controlled substance, is guilty of possession
+13 of a controlled substance and shall be punished for a category D
+14 felony as provided in NRS 193.130, and may be further punished by
+15 a fine of not more than $20,000.
+16 (c) If the controlled substance is listed in schedule I or II and the
+17 quantity possessed is 14 grams or more, but less than 28 grams, or if
+18 the controlled substance is listed in schedule III, IV or V and the
+19 quantity possessed is 28 grams or more, but less than 200 grams, is
+20 guilty of low-level possession of a controlled substance and shall be
+21 punished for a category C felony as provided in NRS 193.130.
+22 (d) If the controlled substance is listed in schedule I or II and the
+23 quantity possessed is 28 grams or more, but less than 42 grams, or if
+24 the controlled substance is listed in schedule III, IV or V and the
+25 quantity possessed is 200 grams or more, is guilty of mid-level
+26 possession of a controlled substance and shall be punished for a
+27 category B felony by imprisonment in the state prison for a
+28 minimum term of not less than 1 year and a maximum term of not
+29 more than 10 years and by a fine of not more than $50,000.
+30 (e) If the controlled substance is listed in schedule I or II and the
+31 quantity possessed is 42 grams or more, but less than 100 grams, is
+32 guilty of high-level possession of a controlled substance and shall be
+33 punished for a category B felony by imprisonment in the state prison
+34 for a minimum term of not less than 2 years and a maximum term of
+35 not more than 15 years and by a fine of not more than $50,000.
+36 3. Unless a greater penalty is provided in NRS 212.160,
+37 453.337 or 453.3385, a person who is convicted of the possession of
+38 flunitrazepam or gamma-hydroxybutyrate, or any substance for
+39 which flunitrazepam or gamma-hydroxybutyrate is an immediate
+40 precursor, is guilty of a category B felony and shall be punished by
+41 imprisonment in the state prison for a minimum term of not less
+42 than 1 year and a maximum term of not more than 6 years.
+43 4. Unless a greater penalty is provided pursuant to NRS
+44 212.160, a person who is convicted of the possession of 1 ounce or
+-
+*AB104*
+
+– 13 –
+1 less of marijuana is guilty of a misdemeanor and shall be punished
+2 by:
+3 (a) Performing not more than 24 hours of community service;
+4 (b) Attending the live meeting described in paragraph (a) of
+5 subsection 2 of NRS 484C.530 and complying with any other
+6 requirements set forth in that section; or
+7 (c) Being required to undergo an evaluation in accordance with
+8 subsection 1 of NRS 484C.350,
+9  or any combination thereof.
+10 5. Unless a greater penalty is provided pursuant to NRS
+11 212.160, a person who is convicted of the possession of more than 1
+12 ounce, but less than 50 pounds, of marijuana or more than one-
+13 eighth of an ounce, but less than one pound, of concentrated
+14 cannabis is guilty of a category E felony and shall be punished as
+15 provided in NRS 193.130.
+16 6. It is not a violation of this section if a person possesses a
+17 trace amount of a controlled substance and that trace amount is in or
+18 on a hypodermic device obtained from a sterile hypodermic device
+19 program pursuant to NRS 439.985 to 439.994, inclusive.
+20 7. The court may grant probation to or suspend the sentence of
+21 a person convicted of violating this section.
+22 8. If a person fulfills the terms and conditions imposed for a
+23 violation of subsection 4, the court shall, without a hearing, order
+24 sealed all documents, papers and exhibits in that person’s record,
+25 minute book entries and entries on dockets, and other documents
+26 relating to the case in the custody of such other agencies and
+27 officers as are named in the court’s order. The court shall cause a
+28 copy of the order to be sent to each agency or officer named in the
+29 order. Each such agency or officer shall notify the court in writing
+30 of its compliance with the order.
+31 9. As used in this section:
+32 (a) “Controlled substance” includes flunitrazepam, gamma-
+33 hydroxybutyrate and each substance for which flunitrazepam or
+34 gamma-hydroxybutyrate is an immediate precursor.
+35 (b) “Marijuana” does not include concentrated cannabis.
+36 (c) “Sterile hypodermic device program” has the meaning
+37 ascribed to it in NRS 439.986.
+38 Sec. 11. NRS 453.381 is hereby amended to read as follows:
+39 453.381 1. In addition to the limitations imposed by NRS
+40 453.256 and 453.3611 to 453.3648, inclusive, a physician, physician
+41 assistant, dentist, advanced practice registered nurse, [certified
+42 registered nurse anesthetist,] podiatric physician or pharmacist
+43 registered pursuant to NRS 639.28079 may prescribe or administer
+44 controlled substances only for a legitimate medical purpose and in
+45 the usual course of his or her professional practice, and he or she
+-
+*AB104*
+
+– 14 –
+1 shall not prescribe, administer or dispense a controlled substance
+2 listed in schedule II for himself or herself, his or her spouse or his or
+3 her children except in cases of emergency.
+4 2. A veterinarian, in the course of his or her professional
+5 practice only, and not for use by a human being, may prescribe,
+6 possess and administer controlled substances, and the veterinarian
+7 may cause them to be administered by a veterinary technician under
+8 the direction and supervision of the veterinarian.
+9 3. A euthanasia technician, within the scope of his or her
+10 license, and not for use by a human being, may possess and
+11 administer sodium pentobarbital.
+12 4. A pharmacist shall not fill an order which purports to be a
+13 prescription if the pharmacist has reason to believe that it was not
+14 issued in the usual course of the professional practice of a physician,
+15 physician assistant, dentist, advanced practice registered nurse,
+16 [certified registered nurse anesthetist,] podiatric physician,
+17 pharmacist registered pursuant to NRS 639.28079 or veterinarian.
+18 5. Any person who has obtained from a physician, physician
+19 assistant, dentist, advanced practice registered nurse, [certified
+20 registered nurse anesthetist,] podiatric physician, pharmacist
+21 registered pursuant to NRS 639.28079 or veterinarian any controlled
+22 substance for administration to a patient during the absence of the
+23 physician, physician assistant, dentist, advanced practice registered
+24 nurse, [certified registered nurse anesthetist,] podiatric physician,
+25 pharmacist or veterinarian shall return to him or her any unused
+26 portion of the substance when it is no longer required by the patient.
+27 6. A manufacturer, wholesale supplier or other person legally
+28 able to furnish or sell any controlled substance listed in schedule II
+29 shall not provide samples of such a controlled substance to
+30 registrants.
+31 7. A salesperson of any manufacturer or wholesaler of
+32 pharmaceuticals shall not possess, transport or furnish any
+33 controlled substance listed in schedule II.
+34 8. A person shall not dispense a controlled substance in
+35 violation of a regulation adopted by the Board.
+36 Sec. 12. NRS 453.391 is hereby amended to read as follows:
+37 453.391 A person shall not:
+38 1. Unlawfully take, obtain or attempt to take or obtain a
+39 controlled substance or a prescription for a controlled substance
+40 from a manufacturer, wholesaler, pharmacist, physician, physician
+41 assistant, dentist, advanced practice registered nurse, [certified
+42 registered nurse anesthetist,] veterinarian or any other person
+43 authorized to administer, dispense or possess controlled substances.
+44 2. While undergoing treatment and being supplied with any
+45 controlled substance or a prescription for any controlled substance
+-
+*AB104*
+
+– 15 –
+1 from one practitioner, knowingly obtain any controlled substance or
+2 a prescription for a controlled substance from another practitioner
+3 without disclosing this fact to the second practitioner.
+4 Sec. 13. NRS 454.00958 is hereby amended to read as
+5 follows:
+6 454.00958 “Practitioner” means:
+7 1. A physician, dentist, veterinarian or podiatric physician who
+8 holds a valid license to practice his or her profession in this State.
+9 2. A pharmacy, hospital or other institution licensed or
+10 registered to distribute, dispense, conduct research with respect to or
+11 to administer a dangerous drug in the course of professional practice
+12 in this State.
+13 3. When relating to the prescription of poisons, dangerous
+14 drugs and devices:
+15 (a) An advanced practice registered nurse who holds a certificate
+16 from the State Board of Pharmacy permitting him or her so to
+17 prescribe; or
+18 (b) A physician assistant who holds a license from the Board of
+19 Medical Examiners or the State Board of Osteopathic Medicine and
+20 a certificate from the State Board of Pharmacy permitting him or her
+21 so to prescribe.
+22 4. An optometrist who is certified to prescribe and administer
+23 pharmaceutical agents pursuant to NRS 636.288 when the
+24 optometrist prescribes or administers dangerous drugs which are
+25 within the scope of his or her certification.
+26 5. A dental hygienist who holds a valid license to practice
+27 dental hygiene in this State and:
+28 (a) Is authorized to prescribe and dispense the dangerous drugs
+29 listed in NRS 631.3105 in accordance with the provisions of that
+30 section and the regulations adopted pursuant thereto; and
+31 (b) Holds a certificate issued by the State Board of Pharmacy
+32 pursuant to NRS 639.1374 authorizing him or her to so prescribe.
+33 6. [A certified registered nurse anesthetist who orders,
+34 prescribes, possesses or administers poisons, dangerous drugs or
+35 devices in accordance with NRS 632.2397.
+36 7.] A pharmacist who is registered pursuant to NRS 639.28079
+37 to prescribe and dispense drugs for medication-assisted treatment.
+38 Sec. 14. 1. Notwithstanding the amendatory provisions of
+39 this act, any person who, on September 30, 2027, holds a valid
+40 certificate of registration to practice as a certified registered nurse
+41 anesthetist:
+42 (a) May continue to engage in practice as a certified registered
+43 nurse anesthetist pursuant to that certificate without obtaining a
+44 license as an advanced practice registered nurse until October 1,
+45 2028; and
+-
+*AB104*
+
+– 16 –
+1 (b) May not engage in practice as a certified registered nurse
+2 anesthetist pursuant to paragraph (a) except in accordance with the
+3 provisions of NRS 453.035, 453.038, 453.091, 453.126, 453.128,
+4 453.226, 453.336, 453.381, 453.391, 454.00958, 630.021, 632.014,
+5 632.2395, 632.2397, 632.345 and 639.0125, as those sections
+6 existed on September 30, 2027, and the regulations adopted
+7 pursuant thereto.
+8 2. Until October 1, 2028, a certificate of registration issued by
+9 the State Board of Nursing or the State Board of Pharmacy that is
+10 required for practice pursuant to subsection 1 may be renewed in
+11 accordance with the requirements governing its renewal as those
+12 requirements existed on September 30, 2027.
+13 3. Until October 1, 2028, a person may carry out an order or
+14 fill a prescription lawfully issued pursuant to subsection 1 to the
+15 extent authorized by the provisions of law and regulations described
+16 in paragraph (b) of subsection 1.
+17 4. As used in this section:
+18 (a) “Advanced practice registered nurse” has the meaning
+19 ascribed to it in NRS 632.012.
+20 (b) “Certified registered nurse anesthetist” has the
+21 meaning ascribed to it in NRS 632.014, as that section existed on
+22 September 30, 2027.
+23 Sec. 15. NRS 453.035, 632.014, 632.2395 and 632.2397 are
+24 hereby repealed.
+25 Sec. 16. 1. This section becomes effective upon passage and
+26 approval.
+27 2. Sections 1 to 15, inclusive, of this act become effective:
+28 (a) Upon passage and approval for the purpose of adopting any
+29 regulations and performing any other preparatory administrative
+30 tasks that are necessary to carry out the provisions of this act; and
+31 (b) On October 1, 2027, for all other purposes.
+LEADLINES OF REPEALED SECTIONS
+453.035 “Certified registered nurse anesthetist” defined.
+632.014 “Certified registered nurse anesthetist” defined.
+632.2395 Certified registered nurse anesthetist:
+Qualifications; issuance of certificate; regulations.
+632.2397 Certified registered nurse anesthetist: Authorized
+practice; prohibited acts.
+H
+-
+*AB104*

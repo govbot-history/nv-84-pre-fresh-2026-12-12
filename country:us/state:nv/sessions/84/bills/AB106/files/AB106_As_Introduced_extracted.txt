@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 106
+ASSEMBLY BILL NO. 106–ASSEMBLYMEMBER CARTER
+PREFILED DECEMBER 8, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to general improvement
+districts. (BDR 25-327)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to general improvement districts; increasing the
+fines a board of trustees of certain general improvement
+districts are authorized to impose for violations of certain
+sanitation regulations or ordinances; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes, under certain circumstances, the creation of a general
+2 improvement district governed by a board of trustees to provide certain
+3 governmental services and facilities to the residents of the district. (NRS 318.050,
+4 318.116) Existing law authorizes the board of trustees of a general improvement
+5 district with basic powers relating to storm drainage facilities, sanitary sewer
+6 facilities, refuse collection and disposal facilities, and water facilities, or any
+7 combination of such facilities, to make and enforce all necessary regulations for the
+8 removal of sewage, garbage or other refuse and for the proper use of water within
+9 the district. Existing law further authorizes the board to provide that any person
+10 who violates such regulations or ordinances will be punished by a fine not to
+11 exceed $100, or by imprisonment not to exceed 1 month, or by both fine and
+12 imprisonment. (NRS 318.170) Section 1 of this bill: (1) increases the maximum
+13 fine for such a violation from $100 to $1,000; (2) provides that the fine may be
+14 imposed per day for each day the violation continues; and (3) provides that any
+15 number of violations that occur in a single day constitute a single violation.
+16 Existing law further authorizes the board to provide that any industrial user
+17 who violates a federally mandated standard will be punished by a fine not to exceed
+18 $1,000 per day for each day the violation continues. (NRS 318.170) Section 1
+19 increases the maximum fine for such a violation from $1,000 to $25,000.
+-
+*AB106*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 318.170 is hereby amended to read as follows:
+2 318.170 1. The board may, in connection with a district with
+3 basic powers relating to storm drainage facilities, sanitary sewer
+4 facilities, refuse collection and disposal facilities, and water
+5 facilities, or any combination of such facilities:
+6 (a) Consult with the Division of Public and Behavioral Health of
+7 the Department of Human Services about any system or proposed
+8 system of drainage or sewage or garbage and other refuse collection
+9 and disposal as to the best method of disposing of the district’s
+10 drainage or sewage or garbage and other refuse with reference to the
+11 existing and future needs of other cities, towns, districts or other
+12 persons which may be affected, and submit to the Division of Public
+13 and Behavioral Health for its advice and approval the district’s
+14 proposed system of drainage or sewage or garbage and other refuse
+15 disposal and collection, including without limitation both liquid
+16 wastes and solid wastes.
+17 (b) Except as limited by the provisions of paragraph (c), compel
+18 all owners of inhabited property in the district to use the district’s
+19 system for the collection and disposal of sewage, garbage and other
+20 refuse, either as to liquid wastes, or solid wastes, or both liquid
+21 wastes and solid wastes, by connection with the district’s sewer
+22 system or otherwise, except for industrial property for which
+23 arrangements have been made with local health authorities for the
+24 disposal of wastes.
+25 (c) Cause a connection by an owner of inhabited property to
+26 such a system if a service line is brought by the district to a point
+27 within 400 feet of his or her dwelling place, and upon a failure of
+28 the owner so to connect within 60 days after written mailed notice
+29 by the board, cause:
+30 (1) The connection to be made by a person other than an
+31 owner; and
+32 (2) A lien to be filed against the property for expense
+33 incurred in making the connection.
+34 (d) Make and enforce all necessary regulations for the removal
+35 of sewage, garbage or other refuse, and for the proper use of water
+36 within the district.
+37 (e) Make all other sanitary regulations not in conflict with the
+38 Constitution or laws of this State, and provide that any [person] :
+39 (1) Person who violates these regulations or ordinances shall
+40 be punished by a fine not to exceed [$100] $1,000 per day for each
+41 day the violation continues, or by imprisonment not to exceed 1
+42 month, or by both fine and imprisonment [.] ; and
+-
+*AB106*
+
+– 3 –
+1 (2) Number of violations that occur in a single day
+2 constitutes a single violation.
+3 (f) Provide that any industrial user who violates a federally
+4 mandated standard shall be punished by a fine not to exceed
+5 [$1,000] $25,000 per day for each day the violation continues.
+6 2. A district shall not proceed to acquire or improve any system
+7 of water supply, drainage or sewage disposal or garbage and other
+8 refuse collection and disposal without first obtaining the approval of
+9 the county board of health.
+10 3. As used in this section:
+11 (a) “Drainage” means rainfall, surface and subsoil water.
+12 (b) “Sewage” means domestic and industrial filth and waste.
+13 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB106*
