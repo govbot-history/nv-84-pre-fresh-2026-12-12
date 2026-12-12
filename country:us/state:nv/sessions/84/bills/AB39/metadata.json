@@ -70,7 +70,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Fiscal Note: Department of Tourism and Cultural Affairs  (As Introduced)",
+      "links": [
+        {
+          "url": "https://www.leg.state.nv.us/Session/84th2027/FiscalNotes/52.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
